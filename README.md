@@ -80,6 +80,17 @@ export async function gated<In, Out>(
 
 </details>
 
+## Run it
+
+Node.js 22.6+ and the Claude Code CLI, signed in to your own subscription. This repository holds the CLI version.
+
+```bash
+node --experimental-strip-types bin/proposalmind.ts examples/notes.md --library examples/past-work --out ./proposal
+npm test
+```
+
+Each stage stops for you to approve, edit or send back. Approved stages are saved, so a second run resumes.
+
 ---
 
 <div align="center">
