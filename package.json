@@ -1,0 +1,13 @@
+{
+  "name": "proposalmind",
+  "version": "0.7.0",
+  "description": "Raw client notes to an approved requirements document and proposal, through six gated stages",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "proposalmind": "bin/proposalmind.ts" },
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings bin/proposalmind.ts",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts"
+  }
+}
